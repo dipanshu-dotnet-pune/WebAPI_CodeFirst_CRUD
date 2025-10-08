@@ -1,0 +1,6 @@
+@WebApplication5_CodeFirst_CRUD_HostAddress = http://localhost:5135
+
+GET {{WebApplication5_CodeFirst_CRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
